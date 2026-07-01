@@ -1,0 +1,29 @@
+crazygl-hero[data-crazygl="aurora-plane"] crazygl-stage {
+	position: absolute;
+	inset: 0;
+	z-index: 0;
+}
+
+.crazygl-aurora-plane-canvas {
+	display: block;
+	position: absolute;
+	inset: 0;
+	width: 100%;
+	height: 100%;
+}
+
+crazygl-hero[data-crazygl="aurora-plane"] crazygl-content { position: absolute; inset: 0; z-index: 1;
+	min-height: 100%;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	color: white;
+}
+
+crazygl-hero[data-crazygl="aurora-plane"] crazygl-heading {
+	text-shadow: 0 4px 36px rgba(0, 0, 0, 0.55);
+}
+
+crazygl-hero[data-crazygl="aurora-plane"] crazygl-subheading {
+	color: rgba(255, 255, 255, 0.78);
+}

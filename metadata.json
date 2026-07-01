@@ -1,0 +1,186 @@
+{
+  "name": "Aurora Plane",
+  "slug": "aurora-plane",
+  "version": 1,
+  "description": "A pure-CSS animated aurora hero. Cheap, calm, and responsive \u2014 a great default when CSS is enough.",
+  "dependencies": [],
+  "authorName": "@ybouane",
+  "authorUrl": "https://x.com/ybouane",
+  "tags": [
+    "aurora",
+    "css",
+    "gradient",
+    "calm",
+    "efficient",
+    "no-js-animation"
+  ],
+  "category": "Atmospheric",
+  "featured": true,
+  "poster": "/images/heroes/aurora-plane.png",
+  "install": {
+    "package": "@crazygl/hero-aurora-plane"
+  },
+  "config": {
+    "managedWidth": true,
+    "innerWidth": 1200,
+    "managedHeight": true,
+    "defaultHeight": 640,
+    "styleInheritance": "none",
+    "usesCanvas": true,
+    "usesWebGL": true,
+    "pointerTracking": true,
+    "resizeTracking": true,
+    "interactive": true,
+    "supportsFontCustomization": true,
+    "interactivityModes": [
+      "pointer",
+      "accelerometer",
+      "none"
+    ],
+    "interactivity": "pointer"
+  },
+  "customizer": {
+    "sections": [
+      {
+        "label": "Content",
+        "fields": [
+          {
+            "id": "contentType",
+            "label": "Content Type",
+            "type": "select",
+            "default": "heading",
+            "options": [
+              {
+                "label": "Heading",
+                "value": "heading"
+              },
+              {
+                "label": "Two Columns",
+                "value": "two-columns"
+              },
+              {
+                "label": "Custom",
+                "value": "custom"
+              }
+            ]
+          },
+          {
+            "id": "heading",
+            "label": "Heading",
+            "type": "text",
+            "default": "Calm, by design.",
+            "showWhen": {
+              "contentType": "heading"
+            }
+          },
+          {
+            "id": "subheading",
+            "label": "Subheading",
+            "type": "textarea",
+            "default": "A hero that renders instantly and stays out of your way.",
+            "showWhen": {
+              "contentType": "heading"
+            }
+          },
+          {
+            "id": "media",
+            "label": "Media",
+            "type": "media",
+            "default": "",
+            "showWhen": {
+              "contentType": "heading"
+            }
+          },
+          {
+            "id": "column1",
+            "label": "Column 1",
+            "type": "node",
+            "default": "<h2>Quiet sky</h2><p>A serene horizon for serious headlines.</p>",
+            "showWhen": {
+              "contentType": "two-columns"
+            }
+          },
+          {
+            "id": "column2",
+            "label": "Column 2",
+            "type": "node",
+            "default": "<h2>Stars + ribbons</h2><p>WebGL aurora with parallax tilt.</p>",
+            "showWhen": {
+              "contentType": "two-columns"
+            }
+          },
+          {
+            "id": "content",
+            "label": "Content",
+            "type": "node",
+            "default": "<h1>Calm, by design.</h1><p>Aurora ribbons over a deep starfield.</p>",
+            "showWhen": {
+              "contentType": "custom"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Style",
+        "fields": [
+          {
+            "id": "color1",
+            "label": "Aurora 1",
+            "type": "color",
+            "default": "#3be0c8"
+          },
+          {
+            "id": "color2",
+            "label": "Aurora 2",
+            "type": "color",
+            "default": "#a67bff"
+          },
+          {
+            "id": "color3",
+            "label": "Aurora 3",
+            "type": "color",
+            "default": "#ff6fb7"
+          },
+          {
+            "id": "backgroundColor",
+            "label": "Background",
+            "type": "color",
+            "default": "#06061a"
+          },
+          {
+            "id": "intensity",
+            "label": "Intensity",
+            "type": "slider",
+            "default": 1,
+            "min": 0.2,
+            "max": 2,
+            "step": 0.01
+          },
+          {
+            "id": "speed",
+            "label": "Drift Speed",
+            "type": "slider",
+            "default": 0.45,
+            "min": 0,
+            "max": 2,
+            "step": 0.01
+          }
+        ]
+      },
+      {
+        "label": "Typography",
+        "fields": [
+          {
+            "id": "headingFontFamily",
+            "label": "Heading Font",
+            "type": "font",
+            "default": "Inherit",
+            "showWhen": {
+              "contentType": "heading"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
