@@ -3,7 +3,7 @@ name: aurora-plane
 description: "A pure-CSS animated aurora hero. Cheap, calm, and responsive — a great default when CSS is enough."
 metadata:
   author: "@ybouane"
-  version: "0.1.0"
+  version: "0.1.1"
 ---
 
 ## How To Use This Skill

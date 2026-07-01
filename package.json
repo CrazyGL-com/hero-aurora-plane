@@ -1,7 +1,7 @@
 {
   "name": "@crazygl/hero-aurora-plane",
-  "version": "0.1.0",
-  "description": "Aurora Plane — a pure-CSS animated aurora gradient hero. Zero canvas, zero JS animation cost.",
+  "version": "0.1.1",
+  "description": "Aurora Plane — A pure-CSS animated aurora hero. Cheap, calm, and responsive — a great default when CSS is enough. A customizable CrazyGL animated hero section — WebGL, React, drop-in.",
   "type": "module",
   "main": "./dist/index.js",
   "module": "./dist/index.js",
@@ -21,7 +21,7 @@
     "LICENSE"
   ],
   "dependencies": {
-    "@crazygl/core": "^0.1.0"
+    "@crazygl/core": "^0.1.1"
   },
   "peerDependencies": {
     "react": ">=18",
@@ -36,5 +36,30 @@
   },
   "publishConfig": {
     "access": "public"
+  },
+  "keywords": [
+    "aurora",
+    "css",
+    "gradient",
+    "calm",
+    "efficient",
+    "no-js-animation",
+    "aurora-plane",
+    "crazygl",
+    "hero",
+    "hero-section",
+    "webgl",
+    "react",
+    "animation",
+    "ui",
+    "landing-page",
+    "interactive",
+    "frontend",
+    "component",
+    "canvas",
+    "three"
+  ],
+  "bugs": {
+    "url": "https://github.com/crazygl-com/hero-aurora-plane/issues"
   }
 }
